@@ -2,6 +2,10 @@
 
 A 3D endless railway runner game controlled **entirely through webcam hand signals** using real-time computer vision — no keyboard or mouse gameplay controls.
 
+## Preview
+
+![VisionRunner 3D Screenshot](screenshots/preview.png)
+
 ## Features
 
 - **Hand-Signal Controls (MediaPipe HandLandmarker)**
