@@ -7,6 +7,9 @@ A 3D endless railway runner game controlled **entirely through webcam hand signa
 ### Main Menu / Landing Page
 ![VisionRunner 3D Landing Page](screenshots/landing-page.png)
 
+### Active Gameplay
+![VisionRunner 3D Gameplay](screenshots/gameplay.png)
+
 ### Settings & Calibration
 ![VisionRunner 3D Settings](screenshots/settings.png)
 
